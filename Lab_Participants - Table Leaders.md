@@ -13,9 +13,9 @@ The site is unlisted, but anything pushed stays in the GitHub history. Don't add
 | --- | --- | --- | --- |
 | 1 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-01 | `demo-01@paradigmventures.ai` | Zavian Valedón (`zavian.valedon@yale.edu`) |
 | 2 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-02 | `demo-02@paradigmventures.ai` | Danielle Yoon (`danielle.yoon@yale.edu`) |
-| 3 | demo-03 | `demo-03@paradigmventures.ai` | David Vasquez (`david.vasquez@yale.edu`) |
+| 3 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-03 | `demo-03@paradigmventures.ai` | David Vasquez (`david.vasquez@yale.edu`) |
 | 4 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-04 | `demo-04@paradigmventures.ai` | Hamilton Henderson (`hamilton.henderson@yale.edu`) |
-| 5 | demo-05 | `demo-05@paradigmventures.ai` | Ryan Feder (`ryan.feder@yale.edu`) |
+| 5 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-05 | `demo-05@paradigmventures.ai` | Ryan Feder (`ryan.feder@yale.edu`) |
 | 6 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-06 | `demo-06@paradigmventures.ai` | Daniel Liu (`daniel.liu.dl2324@yale.edu`) |
 | 7 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-07 | `demo-07@paradigmventures.ai` | Julia Clauson (`julia.clauson@yale.edu`) |
 | 8 | demo-08 | `demo-08@paradigmventures.ai` | Anna Lehman (`anna.lehman@yale.edu`) |
