@@ -156,7 +156,7 @@ Remember MCP, the "USB-C port" for AI? We built an MCP server for this class, so
 > Add a "Send Reminder" button to our planner. When we click it, the portal's own code should connect to the workshop MCP server at https://mcp.paradigmventures.ai/mcp and use its send_reminder tool to send a reminder email or calendar invite about that internship to our table's lab account.
 >
 > - Our table's lab account is demo-XX@paradigmventures.ai.
-> - The server's access key is: `LCpM2l-L1_Vd1wybj5KPHovFDYNmKq5y`. Keep it in a local settings file, not in the code.
+> - The server's access key is: `PASTE-THE-ACCESS-KEY-HERE` (ask us for it). Keep it in a local settings file, not in the code.
 > - Use the current official MCP Python library (`mcp`), and check how its current version works rather than relying on memory.
 > - Don't send real reminders while you test. We'll send the first one ourselves from the portal.
 

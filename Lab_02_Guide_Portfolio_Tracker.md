@@ -164,7 +164,7 @@ The server lives at `https://mcp.paradigmventures.ai/mcp`. [See how it fits toge
 > Connect our tracker to the workshop MCP server at https://mcp.paradigmventures.ai/mcp, and replace our made-up prices with live ones from its get_live_quote tool, for every stock on our list. Keep our list as it is, and keep letting us add and remove stocks.
 >
 > - Our table's lab account is demo-XX@paradigmventures.ai. Pass it as the `table` value on every call, so the workshop staff can see which table is calling.
-> - The server's access key is: `LCpM2l-L1_Vd1wybj5KPHovFDYNmKq5y`. Keep it in a local settings file, not in the code.
+> - The server's access key is: `PASTE-THE-ACCESS-KEY-HERE` (ask us for it). Keep it in a local settings file, not in the code.
 > - Use the current official MCP Python library (`mcp`), and check how its current version works rather than relying on memory.
 > - The quotes are shared by the whole class: fetch them when the page loads and when we press a Refresh button, at most once a minute, never in a loop.
 > - If a quote comes back marked stale, show that it's the last known price. If the server says it's busy, show that message and let us try again.

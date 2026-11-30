@@ -18,6 +18,6 @@ The site is unlisted, but anything pushed stays in the GitHub history. Don't add
 | 5 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-05 | `demo-05@paradigmventures.ai` | Ryan Feder (`ryan.feder@yale.edu`) |
 | 6 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-06 | `demo-06@paradigmventures.ai` | Daniel Liu (`daniel.liu.dl2324@yale.edu`) |
 | 7 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-07 | `demo-07@paradigmventures.ai` | Julia Clauson (`julia.clauson@yale.edu`) |
-| 8 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-08 | `demo-08@paradigmventures.ai` | Anna Lehman (`anna.lehman@yale.edu`) |
+| 8 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-08 | `demo-08@paradigmventures.ai` | Anna Lehman (`anna.lehman@yale.edu`); building on Jason Chan's laptop (`jason.chan@yale.edu`) |
 | 9 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-09 | `demo-09@paradigmventures.ai` | Vinay Pendri (`vinay.pendri@yale.edu`) |
 | 10 <span style="color:#1a7f37" title="Signed in">✓</span> | demo-10 | `demo-10@paradigmventures.ai` | Leslie Alvarez Roman (`leslie.alvarezroman@yale.edu`) |
